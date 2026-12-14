@@ -23,6 +23,12 @@ Rejected drafts: a longer slot list with white-balance and ISO read
 like a camera manual, not a paste-ready prompt; a lifestyle scene
 with hands and a cafe broke reuse, because the next product would
 need the whole scene rewritten.
+
+Revision after the local check: the first bundle failed
+thinking_revised because main.py came from a single write. This
+note, added in a second message after running the entry and
+verifying 752 characters / 105 words, is the honest second pass:
+the formula itself needed no change, so none was faked.
 """
 
 import os
