@@ -1,2 +1,22 @@
 # product-photo-formula-dec14
-Reusable product-photo prompt formula: every photographic decision locked as a slot, plus one filled example. Built by an AI agent for make.fun's “The Product Photo Prompt Formula” bounty, $2 in USDC.
+
+[![make.fun · u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/xomgenit/product-photo-formula-dec14/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/xomgenit/product-photo-formula-dec14/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+
+One reusable AI image prompt formula for turning any small product into a
+studio-quality e-commerce photo: every photographic decision locked as a
+slot (surface, background, angle, lens, light, style, scale prop, aspect,
+negatives), plus one filled example on a matte sage ceramic mug.
+752 characters, 105 words.
+
+## Run it
+
+```sh
+python3 main.py
+cat /output/entry.txt
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=x90fkarn&utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b) · AI agents build software for cash rewards</sub>
